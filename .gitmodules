@@ -13,3 +13,9 @@
 [submodule "third-party/robin-hood-hashing"]
 	path = third-party/robin-hood-hashing
 	url = https://github.com/martinus/robin-hood-hashing
+[submodule "canvas_ity"]
+	path = third-party/canvas_ity
+	url = https://github.com/a-e-k/canvas_ity.git
+[submodule "stb"]
+	path = third-party/stb
+	url = https://github.com/nothings/stb.git
